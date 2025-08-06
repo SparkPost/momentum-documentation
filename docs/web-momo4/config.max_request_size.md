@@ -7,7 +7,7 @@ max_request_size — maximum size of an HTTP request
 
 ## Synopsis
 
-`Max_Recipients_Per_Connection = 102400`
+``Max_Request_Size = 50000``
 
 <a name="idp25368656"></a>
 ## Description
